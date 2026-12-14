@@ -33,11 +33,6 @@ by multiple data sources with an elegant dark design.
 [Football Portal](https://github.com/alrfide/football-portal) ·
 [OpenMatchroom](https://github.com/alrfide/open-matchroom)
 
-### مستودعات عرض مفتوحة المصدر | Open-source showcases
-- [arabic-ai-chatbot](https://github.com/alrfide/arabic-ai-chatbot) — شات بوت عربي للأعمال بقاعدة معرفة قابلة للتحرير وتحويل واتساب
-- [arabic-rtl-landing](https://github.com/alrfide/arabic-rtl-landing) — قالب صفحة هبوط عربية RTL أنيقة، معاينة حية: https://alrfide.github.io/arabic-rtl-landing/
-- [excel-data-cleaner](https://github.com/alrfide/excel-data-cleaner) — أداة تنظيف Excel/CSV: إزالة تكرار، توحيد هواتف وتواريخ، تقرير تغييرات
-
 ### مشاريع عرض مفتوحة المصدر | Open-source showcases
 - [شات بوت ذكاء اصطناعي عربي](https://github.com/alrfide/arabic-ai-chatbot) — Arabic AI chatbot (Node.js)
 - [صفحة هبوط عربية RTL](https://github.com/alrfide/arabic-rtl-landing) — [معاينة حية](https://alrfide.github.io/arabic-rtl-landing/)
