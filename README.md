@@ -38,6 +38,14 @@ by multiple data sources with an elegant dark design.
 - [arabic-rtl-landing](https://github.com/alrfide/arabic-rtl-landing) — قالب صفحة هبوط عربية RTL أنيقة، معاينة حية: https://alrfide.github.io/arabic-rtl-landing/
 - [excel-data-cleaner](https://github.com/alrfide/excel-data-cleaner) — أداة تنظيف Excel/CSV: إزالة تكرار، توحيد هواتف وتواريخ، تقرير تغييرات
 
+### مشاريع عرض مفتوحة المصدر | Open-source showcases
+- [شات بوت ذكاء اصطناعي عربي](https://github.com/alrfide/arabic-ai-chatbot) — Arabic AI chatbot (Node.js)
+- [صفحة هبوط عربية RTL](https://github.com/alrfide/arabic-rtl-landing) — [معاينة حية](https://alrfide.github.io/arabic-rtl-landing/)
+- [لوحة تحكم عربية](https://github.com/alrfide/arabic-dashboard) — Arabic RTL admin dashboard, [معاينة حية](https://alrfide.github.io/arabic-dashboard/)
+- [بوت طلبات واتساب](https://github.com/alrfide/whatsapp-order-bot) — WhatsApp order bot for small stores
+- [تنظيف بيانات Excel](https://github.com/alrfide/excel-data-cleaner) — Excel/CSV data cleaner
+- [تحويل PDF إلى Excel](https://github.com/alrfide/pdf-to-excel) — PDF tables to Excel/CSV
+
 ## مهاراتي | Skills
 HTML · CSS · JavaScript · Node.js · PostgreSQL · Full-Stack Development ·
 AI Chatbots · AI Automation · Twilio API · Arabic RTL Localization
