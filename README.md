@@ -42,6 +42,8 @@ by multiple data sources with an elegant dark design.
 - [تحويل PDF إلى Excel](https://github.com/alrfide/pdf-to-excel) — PDF tables to Excel/CSV
 - [نظام مخزون ومبيعات عربي](https://github.com/alrfide/arabic-inventory-pos) — Offline Arabic inventory & POS (SQLite, zero dependencies)
 - [مولّد فواتير عربي بالتفقيط](https://github.com/alrfide/arabic-invoice-generator) — Arabic invoice generator with amount-in-words
+- [arabic-appointment-booking](https://github.com/alrfide/arabic-appointment-booking) — نظام حجز مواعيد عربي للعيادات والصالونات
+- [excel-kpi-dashboard](https://github.com/alrfide/excel-kpi-dashboard) — لوحة مؤشرات عربية من Excel/CSV
 
 ## مهاراتي | Skills
 HTML · CSS · JavaScript · Node.js · PostgreSQL · Full-Stack Development ·
