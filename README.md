@@ -52,3 +52,5 @@ AI Chatbots · AI Automation · Twilio API · Arabic RTL Localization
 ## للتواصل والعمل | Hire me
 - Ureed: https://app.ureed.com/profile/251260
 - Upwork: https://www.upwork.com/freelancers/~01c649544d95f430ce
+- [arabic-ecommerce-store](https://github.com/alrfide/arabic-ecommerce-store) — متجر إلكتروني عربي خفيف: كتالوج وطلبات ذرية بالمخزون وحالات طلب
+- [arabic-student-management](https://github.com/alrfide/arabic-student-management) — نظام إدارة طلاب عربي: حضور ودرجات مرجحة وترتيب أوائل ورسوم
