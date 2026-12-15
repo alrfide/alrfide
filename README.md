@@ -1,56 +1,54 @@
 # عبد العليم الرفيد | Abdulaleem Al-Rofaid
 
-مطور ويب عربي من ذمار، اليمن. طالب علوم حاسوب في السنة الرابعة بجامعة ذمار.
-أبني منصات عربية كاملة: مواقع RTL، لوحات تحكم، شات بوت ذكاء اصطناعي، وأتمتة أعمال.
+**Arabic RTL websites & admin dashboards for small businesses.**
+مطور مواقع عربية RTL ولوحات تحكم للأنشطة الصغيرة — من ذمار، اليمن. طالب علوم حاسوب في السنة الرابعة بجامعة ذمار.
 
-Arabic web developer from Dhamar, Yemen. Final-year Computer Science student
-at the University of Dhamar. I build complete Arabic platforms: RTL websites,
-dashboards, AI chatbots, and business automation.
+Final-year Computer Science student at the University of Dhamar, Yemen. I build
+Arabic-first web products: RTL websites, admin dashboards, AI chatbots, and
+WhatsApp ordering — designed right-to-left from the start, not translated after.
 
-## مشاريعي | Projects
+## جرّب بنفسك | Try the live demos
 
-### MEDNOVA — منصة الأدوية بالجملة
-منصة عربية متكاملة لتجارة الأدوية بالجملة: كتالوج منتجات منظم بأقسام وتبويبات،
-حسابات صيدليات موثقة، والأسعار تظهر فقط بعد تسجيل الدخول بحساب معتمد.
-مبنية بـ Node.js وPostgreSQL وواجهة عربية RTL مصممة للهاتف أولاً.
-الكود خاص لحماية المشروع التجاري، والمعاينة متاحة عند الطلب للعملاء الجادين.
+| Project | What it solves | Live demo |
+|---|---|---|
+| **Arabic RTL landing page** | A small business with no page to show services and take WhatsApp orders | [▶ Live demo](https://alrfide.github.io/arabic-rtl-landing/) · [Code](https://github.com/alrfide/arabic-rtl-landing) |
+| **Arabic admin dashboard** | KPI cards, charts, search and filters in a clean RTL interface | [▶ Live demo](https://alrfide.github.io/arabic-dashboard/) · [Code](https://github.com/alrfide/arabic-dashboard) |
+| **Digital restaurant menu** | QR menu with cart that sends the order straight to WhatsApp | [▶ Live demo](https://alrfide.github.io/arabic-restaurant-menu/) · [Code](https://github.com/alrfide/arabic-restaurant-menu) |
+| **Arabic AI chatbot** | Instant Arabic answers to repeated customer questions, editable knowledge base | [▶ Live demo](https://alrfide.github.io/arabic-ai-chatbot/) · [Code](https://github.com/alrfide/arabic-ai-chatbot) |
 
-MEDNOVA is a complete Arabic wholesale pharmaceutical platform: an organized
-product catalog with sections and tabs, verified pharmacy accounts, and prices
-visible only after login with an approved account. Built with Node.js,
-PostgreSQL, and a mobile-first Arabic RTL interface. The code is private to
-protect the commercial project; a preview is available on request.
+## منصات بنيتها | Platforms I built
 
-### KOOORA PRO — المنصة الرياضية
-منصة كرة قدم عربية للمباريات المباشرة والنتائج والإحصائيات، ببيانات من مصادر
-متعددة وتصميم داكن أنيق. [المستودع](https://github.com/alrfide/kooora-pro)
+- **MEDNOVA** — Arabic wholesale pharmaceutical platform: organized catalog with
+  sections and tabs, verified pharmacy accounts, prices visible only after login
+  with an approved account. Node.js · PostgreSQL · mobile-first RTL.
+  Code is private to protect the commercial project; preview on request.
+- **KOOORA PRO** — Arabic football platform: live matches, results and statistics
+  from multiple data sources, elegant dark design.
+  [Repository](https://github.com/alrfide/kooora-pro)
 
-An Arabic football platform for live matches, results, and statistics, powered
-by multiple data sources with an elegant dark design.
+## مشاريع عرض مفتوحة المصدر | More open-source showcases
 
-### Football Portal & OpenMatchroom
-مشروعا مركز مباريات مفتوحا المصدر برخصة MIT:
-[Football Portal](https://github.com/alrfide/football-portal) ·
-[OpenMatchroom](https://github.com/alrfide/open-matchroom)
+13 tested Arabic projects, each with its own cover and a problem/solution README:
 
-### مشاريع عرض مفتوحة المصدر | Open-source showcases
-- [شات بوت ذكاء اصطناعي عربي](https://github.com/alrfide/arabic-ai-chatbot) — Arabic AI chatbot (Node.js)
-- [صفحة هبوط عربية RTL](https://github.com/alrfide/arabic-rtl-landing) — [معاينة حية](https://alrfide.github.io/arabic-rtl-landing/)
-- [لوحة تحكم عربية](https://github.com/alrfide/arabic-dashboard) — Arabic RTL admin dashboard, [معاينة حية](https://alrfide.github.io/arabic-dashboard/)
-- [بوت طلبات واتساب](https://github.com/alrfide/whatsapp-order-bot) — WhatsApp order bot for small stores
-- [تنظيف بيانات Excel](https://github.com/alrfide/excel-data-cleaner) — Excel/CSV data cleaner
-- [تحويل PDF إلى Excel](https://github.com/alrfide/pdf-to-excel) — PDF tables to Excel/CSV
-- [نظام مخزون ومبيعات عربي](https://github.com/alrfide/arabic-inventory-pos) — Offline Arabic inventory & POS (SQLite, zero dependencies)
-- [مولّد فواتير عربي بالتفقيط](https://github.com/alrfide/arabic-invoice-generator) — Arabic invoice generator with amount-in-words
-- [arabic-appointment-booking](https://github.com/alrfide/arabic-appointment-booking) — نظام حجز مواعيد عربي للعيادات والصالونات
-- [excel-kpi-dashboard](https://github.com/alrfide/excel-kpi-dashboard) — لوحة مؤشرات عربية من Excel/CSV
+- [arabic-ecommerce-store](https://github.com/alrfide/arabic-ecommerce-store) — lightweight RTL store, atomic stock checkout
+- [arabic-student-management](https://github.com/alrfide/arabic-student-management) — attendance, weighted grades, ranking, fees
+- [arabic-inventory-pos](https://github.com/alrfide/arabic-inventory-pos) — offline inventory & POS for small shops/pharmacies
+- [whatsapp-order-bot](https://github.com/alrfide/whatsapp-order-bot) — WhatsApp ordering flow for small stores
+- [arabic-appointment-booking](https://github.com/alrfide/arabic-appointment-booking) — conflict-safe booking for clinics & salons
+- [arabic-invoice-generator](https://github.com/alrfide/arabic-invoice-generator) — invoices with Arabic amount-in-words (tafqeet)
+- [excel-data-cleaner](https://github.com/alrfide/excel-data-cleaner) — dedupe and normalize messy Excel/CSV
+- [excel-kpi-dashboard](https://github.com/alrfide/excel-kpi-dashboard) — Excel/CSV to Arabic RTL KPI report
+- [pdf-to-excel](https://github.com/alrfide/pdf-to-excel) — PDF tables to styled RTL Excel/CSV
+- [football-portal](https://github.com/alrfide/football-portal) · [open-matchroom](https://github.com/alrfide/open-matchroom) — open-source match centres (MIT)
 
 ## مهاراتي | Skills
-HTML · CSS · JavaScript · Node.js · PostgreSQL · Full-Stack Development ·
-AI Chatbots · AI Automation · Twilio API · Arabic RTL Localization
+
+React · Node.js · PostgreSQL · Python · JavaScript · HTML/CSS ·
+Arabic RTL localization · Admin dashboards · AI chatbots · WhatsApp ordering ·
+Excel/PDF automation
 
 ## للتواصل والعمل | Hire me
+
 - Ureed: https://app.ureed.com/profile/251260
-- Upwork: https://www.upwork.com/freelancers/~01c649544d95f430ce
-- [arabic-ecommerce-store](https://github.com/alrfide/arabic-ecommerce-store) — متجر إلكتروني عربي خفيف: كتالوج وطلبات ذرية بالمخزون وحالات طلب
-- [arabic-student-management](https://github.com/alrfide/arabic-student-management) — نظام إدارة طلاب عربي: حضور ودرجات مرجحة وترتيب أوائل ورسوم
+- LinkedIn: https://www.linkedin.com/in/عبد-العليم-الرفيد-095645456
+- Contra: https://contra.com/abdulaleem_alrfide_gvhbctkn
