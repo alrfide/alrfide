@@ -15,6 +15,7 @@ WhatsApp ordering — designed right-to-left from the start, not translated afte
 | **Arabic admin dashboard** | KPI cards, charts, search and filters in a clean RTL interface | [▶ Live demo](https://alrfide.github.io/arabic-dashboard/) · [Code](https://github.com/alrfide/arabic-dashboard) |
 | **Digital restaurant menu** | QR menu with cart that sends the order straight to WhatsApp | [▶ Live demo](https://alrfide.github.io/arabic-restaurant-menu/) · [Code](https://github.com/alrfide/arabic-restaurant-menu) |
 | **Arabic AI chatbot** | Instant Arabic answers to repeated customer questions, editable knowledge base | [▶ Live demo](https://alrfide.github.io/arabic-ai-chatbot/) · [Code](https://github.com/alrfide/arabic-ai-chatbot) |
+| **Arabic invoice generator** | Line items, VAT/discount and amount-in-words (tafqeet), print-ready | [▶ Live demo](https://alrfide.github.io/arabic-invoice-generator/) · [Code](https://github.com/alrfide/arabic-invoice-generator) |
 
 ## منصات بنيتها | Platforms I built
 
