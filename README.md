@@ -22,6 +22,7 @@ WhatsApp ordering — designed right-to-left from the start, not translated afte
 | **Arabic student kit** | Student services and project showcase, tabbed by field | [▶ Live demo](https://alrfide.github.io/arabic-student-kit/) · [Code](https://github.com/alrfide/arabic-student-kit) |
 | **Excel data cleaner** | Messy CSV cleaned in the browser: Arabic numerals, phones, dates, hidden duplicates | [▶ Live demo](https://alrfide.github.io/excel-data-cleaner/) · [Code](https://github.com/alrfide/excel-data-cleaner) |
 | **Arabic e-commerce store** | Arabic RTL store demo: catalog, stock, cart, atomic checkout | [▶ Live demo](https://alrfide.github.io/arabic-ecommerce-store/) · [Code](https://github.com/alrfide/arabic-ecommerce-store) |
+| **Dhamar order samples** | Concept WhatsApp-ordering demos for local businesses in Dhamar: menus, cart, one-tap order | [▶ Live demo](https://alrfide.github.io/dhamar-order-samples/) · [Code](https://github.com/alrfide/dhamar-order-samples) |
 
 ## منصات بنيتها | Platforms I built
 
@@ -35,7 +36,7 @@ WhatsApp ordering — designed right-to-left from the start, not translated afte
 
 ## مشاريع عرض مفتوحة المصدر | More open-source showcases
 
-13 tested Arabic projects, each with its own cover and a problem/solution README:
+Arabic projects, each with its own cover and a problem/solution README:
 
 - [arabic-ecommerce-store](https://github.com/alrfide/arabic-ecommerce-store) — lightweight RTL store, atomic stock checkout
 - [arabic-student-management](https://github.com/alrfide/arabic-student-management) — attendance, weighted grades, ranking, fees
@@ -46,6 +47,8 @@ WhatsApp ordering — designed right-to-left from the start, not translated afte
 - [excel-data-cleaner](https://github.com/alrfide/excel-data-cleaner) — dedupe and normalize messy Excel/CSV
 - [excel-kpi-dashboard](https://github.com/alrfide/excel-kpi-dashboard) — Excel/CSV to Arabic RTL KPI report
 - [pdf-to-excel](https://github.com/alrfide/pdf-to-excel) — PDF tables to styled RTL Excel/CSV
+- [arabic-order-sync](https://github.com/alrfide/arabic-order-sync) — order-sync automation: HMAC-signed webhooks, idempotency, retries, Arabic notifications (16 tests)
+- [arabic-subtitle-fixer](https://github.com/alrfide/arabic-subtitle-fixer) — fixes broken Arabic RTL subtitles for Shorts; my WebVTT contribution was merged upstream
 - [football-portal](https://github.com/alrfide/football-portal) · [open-matchroom](https://github.com/alrfide/open-matchroom) — open-source match centres (MIT)
 
 ## مهاراتي | Skills
