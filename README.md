@@ -20,6 +20,8 @@ WhatsApp ordering — designed right-to-left from the start, not translated afte
 | **Gulf business offers** | Ready Arabic offers: QR menu, booking and Excel/HR system | [▶ Live demo](https://alrfide.github.io/gulf-offers/) · [Code](https://github.com/alrfide/gulf-offers) |
 | **Arabic shop toolkit** | Small-shop tools bundle with WhatsApp ordering | [▶ Live demo](https://alrfide.github.io/arabic-shop-toolkit/) · [Code](https://github.com/alrfide/arabic-shop-toolkit) |
 | **Arabic student kit** | Student services and project showcase, tabbed by field | [▶ Live demo](https://alrfide.github.io/arabic-student-kit/) · [Code](https://github.com/alrfide/arabic-student-kit) |
+| **Excel data cleaner** | Messy CSV cleaned in the browser: Arabic numerals, phones, dates, hidden duplicates | [▶ Live demo](https://alrfide.github.io/excel-data-cleaner/) · [Code](https://github.com/alrfide/excel-data-cleaner) |
+| **Arabic e-commerce store** | Arabic RTL store demo: catalog, stock, cart, atomic checkout | [▶ Live demo](https://alrfide.github.io/arabic-ecommerce-store/) · [Code](https://github.com/alrfide/arabic-ecommerce-store) |
 
 ## منصات بنيتها | Platforms I built
 
