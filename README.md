@@ -16,6 +16,10 @@ WhatsApp ordering — designed right-to-left from the start, not translated afte
 | **Digital restaurant menu** | QR menu with cart that sends the order straight to WhatsApp | [▶ Live demo](https://alrfide.github.io/arabic-restaurant-menu/) · [Code](https://github.com/alrfide/arabic-restaurant-menu) |
 | **Arabic AI chatbot** | Instant Arabic answers to repeated customer questions, editable knowledge base | [▶ Live demo](https://alrfide.github.io/arabic-ai-chatbot/) · [Code](https://github.com/alrfide/arabic-ai-chatbot) |
 | **Arabic invoice generator** | Line items, VAT/discount and amount-in-words (tafqeet), print-ready | [▶ Live demo](https://alrfide.github.io/arabic-invoice-generator/) · [Code](https://github.com/alrfide/arabic-invoice-generator) |
+| **Arabic CRM pipeline** | Leads pipeline with stages, follow-ups and Arabic RTL board | [▶ Live demo](https://alrfide.github.io/arabic-crm-pipeline/) · [Code](https://github.com/alrfide/arabic-crm-pipeline) |
+| **Gulf business offers** | Ready Arabic offers: QR menu, booking and Excel/HR system | [▶ Live demo](https://alrfide.github.io/gulf-offers/) · [Code](https://github.com/alrfide/gulf-offers) |
+| **Arabic shop toolkit** | Small-shop tools bundle with WhatsApp ordering | [▶ Live demo](https://alrfide.github.io/arabic-shop-toolkit/) · [Code](https://github.com/alrfide/arabic-shop-toolkit) |
+| **Arabic student kit** | Student services and project showcase, tabbed by field | [▶ Live demo](https://alrfide.github.io/arabic-student-kit/) · [Code](https://github.com/alrfide/arabic-student-kit) |
 
 ## منصات بنيتها | Platforms I built
 
