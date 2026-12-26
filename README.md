@@ -23,6 +23,13 @@ WhatsApp ordering — designed right-to-left from the start, not translated afte
 | **Excel data cleaner** | Messy CSV cleaned in the browser: Arabic numerals, phones, dates, hidden duplicates | [▶ Live demo](https://alrfide.github.io/excel-data-cleaner/) · [Code](https://github.com/alrfide/excel-data-cleaner) |
 | **Arabic e-commerce store** | Arabic RTL store demo: catalog, stock, cart, atomic checkout | [▶ Live demo](https://alrfide.github.io/arabic-ecommerce-store/) · [Code](https://github.com/alrfide/arabic-ecommerce-store) |
 | **Dhamar order samples** | Concept WhatsApp-ordering demos for local businesses in Dhamar: menus, cart, one-tap order | [▶ Live demo](https://alrfide.github.io/dhamar-order-samples/) · [Code](https://github.com/alrfide/dhamar-order-samples) |
+| **Arabic appointment booking** | Conflict-safe booking for clinics & salons: double-booking prevented, cancellation frees the slot | [▶ Live demo](https://alrfide.github.io/arabic-appointment-booking/) · [Code](https://github.com/alrfide/arabic-appointment-booking) |
+| **WhatsApp order bot** | Full Arabic ordering chat: numbered menu, cart, free delivery over a threshold, numbered confirmation | [▶ Live demo](https://alrfide.github.io/whatsapp-order-bot/) · [Code](https://github.com/alrfide/whatsapp-order-bot) |
+| **PDF tables to Excel** | Paste a table copied from a PDF: header detected, Arabic numerals become summable values, download Excel/CSV | [▶ Live demo](https://alrfide.github.io/pdf-to-excel/) · [Code](https://github.com/alrfide/pdf-to-excel) |
+| **Arabic order sync** | Signed webhooks, duplicate prevention, forgery rejection, exponential retries to a dead-letter queue | [▶ Live demo](https://alrfide.github.io/arabic-order-sync/) · [Code](https://github.com/alrfide/arabic-order-sync) |
+| **Arabic inventory & POS** | Offline inventory and point of sale for small shops and pharmacies | [▶ Live demo](https://alrfide.github.io/arabic-inventory-pos/) · [Code](https://github.com/alrfide/arabic-inventory-pos) |
+| **Excel KPI dashboard** | Excel/CSV turned into an Arabic RTL KPI report | [▶ Live demo](https://alrfide.github.io/excel-kpi-dashboard/) · [Code](https://github.com/alrfide/excel-kpi-dashboard) |
+| **Arabic student management** | Attendance, weighted grades, ranking and fees for institutes | [▶ Live demo](https://alrfide.github.io/arabic-student-management/) · [Code](https://github.com/alrfide/arabic-student-management) |
 
 ## منصات بنيتها | Platforms I built
 
@@ -62,3 +69,4 @@ Excel/PDF automation
 - Ureed: https://app.ureed.com/profile/251260
 - LinkedIn: https://www.linkedin.com/in/عبد-العليم-الرفيد-095645456
 - Contra: https://contra.com/abdulaleem_alrfide_gvhbctkn
+- WhatsApp: https://wa.me/967771796368
